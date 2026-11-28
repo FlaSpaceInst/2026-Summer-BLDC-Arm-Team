@@ -656,18 +656,18 @@ void Stop() {
   idle_right_speed = idle_right_speed / 2;
 
   if (idle_left_speed < 0) {
-    frontLeft.set_speed(-1 * idle_left_speed);
+    frontLeft.set_speed(idle_left_speed);
     backLeft.set_speed(-1 * idle_left_speed);
   } else {
-    frontLeft.set_speed(idle_left_speed);
+    frontLeft.set_speed(-1 * idle_left_speed);
     backLeft.set_speed(idle_left_speed);
   }
 
   if (idle_right_speed < 0) {
-    backRight.set_speed(-1 * idle_right_speed);
+    backRight.set_speed(idle_right_speed);
     frontRight.set_speed(-1 * idle_right_speed);
   } else {
-    backRight.set_speed(idle_right_speed);
+    backRight.set_speed(-1 * idle_right_speed);
     frontRight.set_speed(idle_right_speed);
   }
 }
